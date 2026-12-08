@@ -5,7 +5,7 @@ Donate link:
 **Requires at least:** 6.5  
 **Requires PHP:** 8.2  
 **Tested up to:** 7.1  
-**Stable tag:** 3.3.0  
+**Stable tag:** 3.4.0  
 **License:** GPLv2 or later  
 **License URI:** http://www.gnu.org/licenses/gpl-2.0.html  
 
@@ -121,6 +121,17 @@ In JavaScript use `window.italyCookieChoices.hasConsent( 'statistics' )`, in PHP
 7. The placeholder of a blocked video
 
 ## Changelog ##
+
+### 3.4.0 ###
+
+* Import the settings of Real Cookie Banner, CookieAdmin, WPConsent, My Agile Privacy, SureCookie and Beautiful Cookie Consent
+* Scan the cookies in the browser: each page loads in a hidden frame and the unknown cookies become site cookies with their duration
+* A scan assistant suggests the name, the category and the purpose of the unknown third parties and cookies, with the AI provider of WordPress 7.0
+* Abilities to read the status, scan the site and change the settings and the vendors from an AI agent, with the Abilities API of WordPress
+* The scan reports the Google Fonts loaded from the servers of Google
+* Send the consent to Amazon Ads, off by default
+* More vendors to block: Calendly, Mailchimp, Disqus, Dailymotion, Twitch and Amazon Ads
+* The deactivation stops the scheduled scan
 
 ### 3.3.0 ###
 
@@ -457,6 +468,9 @@ Dev time: 50h
 * First release.
 
 ## Upgrade Notice ##
+
+### 3.4.0 ###
+Imports the settings of six more consent plugins, scans the cookies in the browser, adds an AI scan assistant and the abilities for the AI agents, and sends the consent to Amazon Ads.
 
 ### 3.3.0 ###
 Imports the settings of five other consent plugins, scans the site for the vendors, asks the consent per vendor and adds a dashboard widget with the status of the settings.

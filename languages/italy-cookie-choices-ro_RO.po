@@ -1549,7 +1549,7 @@ msgstr ""
 msgid "Add as a custom vendor"
 msgstr ""
 
-#: src/Scan/UI/ScanCron.php:53
+#: src/Scan/UI/ScanCron.php:67
 msgid "Once a month"
 msgstr ""
 
