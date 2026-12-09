@@ -135,16 +135,16 @@
         },
         {
             "name": "italystrap/cache",
-            "version": "2.0.0",
+            "version": "2.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ItalyStrap/cache.git",
-                "reference": "52524111a8c4b6802deda02a29a2a84647961cfc"
+                "reference": "25e76ae7f44abeb9a94c1ca52d4ac653c10f0cca"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ItalyStrap/cache/zipball/52524111a8c4b6802deda02a29a2a84647961cfc",
-                "reference": "52524111a8c4b6802deda02a29a2a84647961cfc",
+                "url": "https://api.github.com/repos/ItalyStrap/cache/zipball/25e76ae7f44abeb9a94c1ca52d4ac653c10f0cca",
+                "reference": "25e76ae7f44abeb9a94c1ca52d4ac653c10f0cca",
                 "shasum": ""
             },
             "require": {
@@ -160,6 +160,7 @@
                 "psr/simple-cache-implementation": "1.0|2.0|3.0"
             },
             "require-dev": {
+                "behat/gherkin": "<4.13",
                 "cache/integration-tests": "^0.17.0",
                 "codeception/module-asserts": "^1.0",
                 "codeception/module-db": "^1.2",
@@ -216,8 +217,8 @@
                 "issues": "https://github.com/ItalyStrap/common/issues",
                 "source": "https://github.com/ItalyStrap/common"
             },
-            "time": "2023-05-20T16:43:54+00:00",
-            "published-time": "2023-05-20T16:51:46+00:00"
+            "time": "2026-12-09T07:09:24+00:00",
+            "published-time": "2026-12-09T07:09:33+00:00"
         },
         {
             "name": "italystrap/common",
@@ -347,16 +348,16 @@
         },
         {
             "name": "italystrap/cron",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ItalyStrap/cron.git",
-                "reference": "75d34f7efb628ae465f3b073bd0221871b3fd3a1"
+                "reference": "54e22c73e4ec147109a36764f953bda89a2772b4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ItalyStrap/cron/zipball/75d34f7efb628ae465f3b073bd0221871b3fd3a1",
-                "reference": "75d34f7efb628ae465f3b073bd0221871b3fd3a1",
+                "url": "https://api.github.com/repos/ItalyStrap/cron/zipball/54e22c73e4ec147109a36764f953bda89a2772b4",
+                "reference": "54e22c73e4ec147109a36764f953bda89a2772b4",
                 "shasum": ""
             },
             "require": {
@@ -384,7 +385,7 @@
             },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
-                "GPL-2.0-or-later"
+                "MIT"
             ],
             "authors": [
                 {
@@ -405,8 +406,8 @@
                 "issues": "https://github.com/ItalyStrap/cron/issues",
                 "source": "https://github.com/ItalyStrap/cron"
             },
-            "time": "2026-11-26T15:32:37+00:00",
-            "published-time": "2026-11-26T15:33:25+00:00"
+            "time": "2026-11-26T15:50:33+00:00",
+            "published-time": "2026-11-26T15:53:53+00:00"
         },
         {
             "name": "italystrap/empress",
